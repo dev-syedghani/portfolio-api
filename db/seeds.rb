@@ -31,13 +31,13 @@ profile.update!(
   location: "Lahore, Pakistan",
   phone: "+92 309 0204019",
   contact_email: "syedghani001@gmail.com",
-  website: "https://sghani001.github.io/personal_portfolio/",
+  website: "https://dev-syedghani.github.io/personal_portfolio/",
   leetcode_url: "https://leetcode.com/syedghani/",
-  avatar_url: "https://avatars.githubusercontent.com/sghani001",
+  avatar_url: "https://avatars.githubusercontent.com/dev-syedghani",
   available_for_hire: true,
   social_links: {
     linkedin: "https://www.linkedin.com/in/syed-m-ghani-357ba4234",
-    github: "https://github.com/sghani001",
+    github: "https://github.com/dev-syedghani",
     email: "mailto:syedghani001@gmail.com"
   },
   skills: [
@@ -178,8 +178,8 @@ projects = [
   {
     title: "rails-guarddog",
     description: "A security scanner purpose-built for Rails applications, designed to complement Brakeman by covering the vulnerability classes it misses — including AI/LLM prompt injection, denial-of-service and ReDoS patterns, supply-chain typosquatting, and IDOR gaps. Ships with twelve dedicated security checkers, each mapped to the relevant CWE and OWASP category, and outputs console, HTML, or JSON reports suitable for CI/CD pipelines.",
-    url: "https://github.com/sghani001/rails-guarddog",
-    github_url: "https://github.com/sghani001/rails-guarddog",
+    url: "https://github.com/dev-syedghani/rails-guarddog",
+    github_url: "https://github.com/dev-syedghani/rails-guarddog",
     tech_stack: ["Ruby", "Security", "AST Analysis", "Brakeman", "CWE", "OWASP"],
     images: ["https://images.unsplash.com/photo-1581092334490-2f9c7e8e1e9c?w=600&h=380&fit=crop"],
     featured: true,
@@ -202,8 +202,8 @@ projects = [
   {
     title: "rails-persona",
     description: "A model-level behavioral analytics engine for Rails that tracks what users do, not just which pages they view. Works on any ActiveRecord model, integrates natively with Sidekiq for background processing, and ships with zero external service dependencies.",
-    url: "https://github.com/sghani001/rails-persona",
-    github_url: "https://github.com/sghani001/rails-persona",
+    url: "https://github.com/dev-syedghani/rails-persona",
+    github_url: "https://github.com/dev-syedghani/rails-persona",
     tech_stack: ["Ruby", "Rails Engine", "Sidekiq", "Analytics"],
     images: ["https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600&h=380&fit=crop"],
     featured: true,
@@ -225,8 +225,8 @@ projects = [
   {
     title: "rails-tenantify",
     description: "A lightweight, row-level multi-tenancy library for modern Rails applications (Rails 7+, Ruby 3.1+), built around explicit tenant scoping and safe defaults that prevent accidental cross-tenant data access.",
-    url: "https://github.com/sghani001/rails-tenantify",
-    github_url: "https://github.com/sghani001/rails-tenantify",
+    url: "https://github.com/dev-syedghani/rails-tenantify",
+    github_url: "https://github.com/dev-syedghani/rails-tenantify",
     tech_stack: ["Ruby on Rails", "SaaS Architecture", "Multi-tenancy"],
     images: ["https://images.unsplash.com/photo-1508830524289-0adcbe822b40?w=600&h=380&fit=crop"],
     featured: true,
@@ -247,8 +247,8 @@ projects = [
   {
     title: "rails-css_unused",
     description: "A static-analysis tool that scans Rails views, templates, and view components to find CSS classes that are declared in stylesheets but never referenced — a maintained, server-free alternative to the long-abandoned deadweight gem.",
-    url: "https://github.com/sghani001/rails-css_unused",
-    github_url: "https://github.com/sghani001/rails-css_unused",
+    url: "https://github.com/dev-syedghani/rails-css_unused",
+    github_url: "https://github.com/dev-syedghani/rails-css_unused",
     tech_stack: ["Ruby", "Static Analysis", "Asset Pipeline"],
     images: ["https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=380&fit=crop"],
     featured: true,
